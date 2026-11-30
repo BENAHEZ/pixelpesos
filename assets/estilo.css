@@ -326,3 +326,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 .juego-t{display:flex;align-items:center;gap:10px}.mini-t{flex:none;width:72px;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--s1)}
 .tabla td:has(.juego-t),.tabla tr:has(.juego-t) td{vertical-align:middle}
 @media (max-width:560px){.mini-t{display:none}}
+.tabla a.juego-t{color:inherit;text-decoration:underline;text-decoration-color:var(--cielo);text-underline-offset:3px}
+.tabla a.juego-t:hover{color:var(--cielo)}
+.tabla td a{color:var(--cielo);font-weight:600;white-space:nowrap}
