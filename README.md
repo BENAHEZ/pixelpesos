@@ -6,6 +6,8 @@
 
 ## Notas recientes
 
+- [Fortnite cierra el Capítulo 7 el 5 de diciembre: hora en México](https://pixeltlan.com/noticias/fortnite-evento-out-of-time-5-diciembre-hora-mexico)
+- [Cómo comprar juegos digitales en México sin caer en fraudes](https://pixeltlan.com/noticias/como-comprar-juegos-digitales-mexico-sin-fraudes)
 - [Silksong tendrá expansión gratis el 11 de diciembre: Sea of Sorrow](https://pixeltlan.com/noticias/hollow-knight-silksong-sea-of-sorrow-gratis)
 - [Ofertas de Black Friday en México: 8 juegos con hasta 90% menos](https://pixeltlan.com/noticias/ofertas-semana-mexico-2026-11-27)
 - [Black Friday en GOG: los mejores juegos de PC en oferta](https://pixeltlan.com/noticias/black-friday-gog-juegos-pc-ofertas-2026)
@@ -19,8 +21,6 @@
 - [Buen Fin 2026 en PlayStation: hasta cuándo duran las ofertas en cada tienda](https://pixeltlan.com/noticias/playstation-ofertas-imperdibles-buen-fin-2026)
 - [GTA VI ya se puede precargar: precio exacto en cada tienda de México](https://pixeltlan.com/noticias/gta-vi-precarga-precio-mexico)
 - [Gemini 4 Carbon ya está disponible: cuánto cuesta usarlo en México](https://pixeltlan.com/noticias/gemini-4-carbon-disponible-precio-mexico)
-- [Zelda: Ocarina of Time rompe récord en Switch 2: esto cuesta en México](https://pixeltlan.com/noticias/zelda-ocarina-of-time-switch-2-record-precio-mexico)
-- [PS Plus de noviembre: Death Stranding 2 encabeza 10 juegos nuevos](https://pixeltlan.com/noticias/ps-plus-noviembre-2026)
 
 Secciones: [Videojuegos](https://pixeltlan.com/categoria/videojuegos) · [Tecnología](https://pixeltlan.com/categoria/tecnologia) · [Ofertas](https://pixeltlan.com/categoria/ofertas) · [Guías](https://pixeltlan.com/categoria/guias) · [RSS](https://pixeltlan.com/feed.xml)
 
