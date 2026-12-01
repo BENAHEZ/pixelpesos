@@ -329,3 +329,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 .tabla a.juego-t{color:inherit;text-decoration:underline;text-decoration-color:var(--cielo);text-underline-offset:3px}
 .tabla a.juego-t:hover{color:var(--cielo)}
 .tabla td a{color:var(--cielo);font-weight:600;white-space:nowrap}
+/* Página de juegos */
+.juego-ficha{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:18px 20px 8px;margin:18px 0}
+.juego-ficha h2{margin-top:.6em}
+.juego-capturas{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.juego-capturas img{flex:0 0 auto;width:200px;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:12px;scroll-snap-align:start}
+.boton-jugar{display:inline-block;background:var(--coral);color:#111;font-weight:800;padding:12px 26px;border-radius:999px;text-decoration:none;font-size:1.1rem}
+.boton-jugar:hover{filter:brightness(1.08)}
+.juego-nota{font-size:.92rem;opacity:.8}
