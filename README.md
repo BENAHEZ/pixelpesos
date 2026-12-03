@@ -6,6 +6,7 @@
 
 ## Notas recientes
 
+- [Game Pass en diciembre: 14 juegos, con The Outer Worlds 2 ya en Premium](https://pixeltlan.com/noticias/xbox-game-pass-diciembre-2026-juegos-mexico)
 - [PS Plus, Game Pass o Switch Online: cuánto cuesta cada plan en México](https://pixeltlan.com/noticias/ps-plus-game-pass-nintendo-switch-online-precios-mexico)
 - [Fortnite cierra el Capítulo 7 el 5 de diciembre: hora en México](https://pixeltlan.com/noticias/fortnite-evento-out-of-time-5-diciembre-hora-mexico)
 - [Cómo comprar juegos digitales en México sin caer en fraudes](https://pixeltlan.com/noticias/como-comprar-juegos-digitales-mexico-sin-fraudes)
@@ -20,7 +21,6 @@
 - [GTA VI sale el jueves: cómo no caer en descargas falsas](https://pixeltlan.com/noticias/gta-vi-descargas-falsas-como-evitar-fraudes)
 - [ChatGPT ya puede comprar por ti: ¿se puede usar en México?](https://pixeltlan.com/noticias/chatgpt-wallet-compras-ia-mexico)
 - [Buen Fin 2026 en PlayStation: hasta cuándo duran las ofertas en cada tienda](https://pixeltlan.com/noticias/playstation-ofertas-imperdibles-buen-fin-2026)
-- [GTA VI ya se puede precargar: precio exacto en cada tienda de México](https://pixeltlan.com/noticias/gta-vi-precarga-precio-mexico)
 
 Secciones: [Videojuegos](https://pixeltlan.com/categoria/videojuegos) · [Tecnología](https://pixeltlan.com/categoria/tecnologia) · [Ofertas](https://pixeltlan.com/categoria/ofertas) · [Guías](https://pixeltlan.com/categoria/guias) · [RSS](https://pixeltlan.com/feed.xml)
 
