@@ -6,6 +6,7 @@
 
 ## Notas recientes
 
+- [Juego gratis de Epic Games esta semana: Strange Antiquities y cuál sigue](https://pixeltlan.com/noticias/juegos-gratis-epic-games-esta-semana)
 - [¿Te regresan tu dinero? Cómo pedir el reembolso de un juego digital en México](https://pixeltlan.com/noticias/como-pedir-reembolso-juego-digital-mexico)
 - [Ofertas de fin de año en México: Hogwarts Legacy a $137 y 7 más que sí valen la pena](https://pixeltlan.com/noticias/ofertas-semana-mexico-2026-12-04)
 - [Game Pass en diciembre: 14 juegos, con The Outer Worlds 2 ya en Premium](https://pixeltlan.com/noticias/xbox-game-pass-diciembre-2026-juegos-mexico)
@@ -20,7 +21,6 @@
 - [GTA VI ya salió: extras gratis y precio exacto en México](https://pixeltlan.com/noticias/gta-vi-ya-disponible-extras-precio-mexico)
 - [The Game Awards 2026: nominados a Juego del Año y a qué hora verlo en México](https://pixeltlan.com/noticias/the-game-awards-2026-nominados-horario-mexico)
 - [GTA VI en Xbox One por la nube: qué necesitas y cuánto cuesta en México](https://pixeltlan.com/noticias/gta-vi-xbox-one-nube-cuanto-cuesta-mexico)
-- [GTA VI sale el jueves: cómo no caer en descargas falsas](https://pixeltlan.com/noticias/gta-vi-descargas-falsas-como-evitar-fraudes)
 
 Secciones: [Videojuegos](https://pixeltlan.com/categoria/videojuegos) · [Tecnología](https://pixeltlan.com/categoria/tecnologia) · [Ofertas](https://pixeltlan.com/categoria/ofertas) · [Guías](https://pixeltlan.com/categoria/guias) · [RSS](https://pixeltlan.com/feed.xml)
 
