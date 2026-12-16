@@ -354,3 +354,18 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 .guias-rel h2{font:700 .74rem/1.2 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin:0 0 10px}
 .guias-rel ul{margin:0;padding-left:1.1em}
 .guias-rel li{margin:6px 0;line-height:1.4}
+
+.social-juego{margin:14px 0 6px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;display:grid;gap:12px}
+.social-juego .sj-titulo{font:700 .74rem/1.2 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin:0 0 6px}
+.sj-estrellas{display:flex;gap:4px}
+.sj-estrellas button{font-size:2rem;line-height:1;min-width:44px;min-height:44px;background:none;border:0;color:var(--line);cursor:pointer;padding:0}
+.sj-estrellas button.on{color:#f5b301}
+@media (hover:hover){.sj-estrellas:hover button{color:#f5b301}.sj-estrellas button:hover~button{color:var(--line)}}
+.sj-promedio{margin:4px 0 0;font-size:.95rem}
+.sj-reacciones{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.sj-reacciones button,.sj-compartir a,.sj-compartir button{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:inherit;font:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.sj-reacciones button.on{border-color:var(--coral);background:rgba(249,115,80,.15)}
+.sj-compartir{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sj-compartir .sj-titulo{flex-basis:100%;margin:0}
+.sj-compartir .sj-wa{background:#1f8f4e;border-color:#1f8f4e;color:#fff}
+.sj-compartir .sj-fb{background:#1b5fd1;border-color:#1b5fd1;color:#fff}
