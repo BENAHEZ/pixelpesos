@@ -349,3 +349,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 .banner-juego:hover .bj-boton,.banner-juego:focus-visible .bj-boton{filter:brightness(1.08)}
 .banner-juego:focus-visible{outline:3px solid var(--cielo);outline-offset:3px}
 @media (max-width:640px){.banner-juego{grid-template-columns:1fr}.bj-texto{padding:14px 16px 18px}.bj-titulo{font-size:1.25rem}}
+
+.guias-rel{margin:28px 0 8px;padding:16px 18px;border:1px solid var(--line);border-left:4px solid var(--coral);border-radius:10px}
+.guias-rel h2{font:700 .74rem/1.2 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin:0 0 10px}
+.guias-rel ul{margin:0;padding-left:1.1em}
+.guias-rel li{margin:6px 0;line-height:1.4}
