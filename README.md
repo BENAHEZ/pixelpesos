@@ -6,7 +6,10 @@
 
 ## Notas recientes
 
+- [DEAD COPIES ya tiene demo gratis en Steam: puzles con tus clones](https://pixeltlan.com/noticias/demo-dead-copies-steam-hora-mexico)
+- [Squadron 42 ya tiene fecha: sale el 30 de junio de 2027 en PC](https://pixeltlan.com/noticias/squadron-42-fecha-lanzamiento-requisitos-pc-mexico)
 - [TRAUMABOX en PS5: cazar clones por $206, pero solo en inglés](https://pixeltlan.com/noticias/traumabox-ps5-precio-mexico)
+- [Ofertas de invierno de Steam 2026: empiezan el 17 de diciembre a las 12:00](https://pixeltlan.com/noticias/rebajas-invierno-steam-2026-fechas-mexico)
 - [BioShock tendrá remake en 2028 y una entrega nueva: Memento Mori](https://pixeltlan.com/noticias/bioshock-remake-memento-mori-precio-mexico)
 - [Cómo regalar un juego digital en México: Steam, Xbox, PS5 y Switch](https://pixeltlan.com/noticias/como-regalar-juego-digital-steam-mexico)
 - [Control parental en Nintendo Switch, PS5 y Xbox, paso a paso](https://pixeltlan.com/noticias/control-parental-nintendo-switch-ps5-xbox)
@@ -18,9 +21,6 @@
 - [¿Se descompuso tu consola? Garantía de Switch, PS5 y Xbox](https://pixeltlan.com/noticias/garantia-consolas-mexico-switch-ps5-xbox)
 - [Juego gratis de Epic Games esta semana: Strange Antiquities y cuál sigue](https://pixeltlan.com/noticias/juegos-gratis-epic-games-esta-semana)
 - [¿Te regresan tu dinero? Cómo pedir el reembolso de un juego digital en México](https://pixeltlan.com/noticias/como-pedir-reembolso-juego-digital-mexico)
-- [Ofertas de fin de año en México: Hogwarts Legacy a $137 y 7 más que sí valen la pena](https://pixeltlan.com/noticias/ofertas-semana-mexico-2026-12-04)
-- [Game Pass en diciembre: 14 juegos, con The Outer Worlds 2 ya en Premium](https://pixeltlan.com/noticias/xbox-game-pass-diciembre-2026-juegos-mexico)
-- [PS Plus, Game Pass o Switch Online: cuánto cuesta cada plan en México](https://pixeltlan.com/noticias/ps-plus-game-pass-nintendo-switch-online-precios-mexico)
 
 Secciones: [Videojuegos](https://pixeltlan.com/categoria/videojuegos) · [Tecnología](https://pixeltlan.com/categoria/tecnologia) · [Ofertas](https://pixeltlan.com/categoria/ofertas) · [Guías](https://pixeltlan.com/categoria/guias) · [RSS](https://pixeltlan.com/feed.xml)
 
